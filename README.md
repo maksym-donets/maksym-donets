@@ -21,6 +21,14 @@ Six weighted scoring dimensions against a 0.95 bar, deliberate model tiering
 and an `evidence/` bundle that includes an audit reporting where the output
 fell short. The rubrics are real and the audit is not flattering.
 
+**[audiobook-gen](https://github.com/maksym-donets/audiobook-gen)** —
+EPUB, PDF and plain text into ACX-compliant audiobooks on open-weight neural TTS.
+A Director layer decides dialogue, emotion, prosody and pauses before anything is
+synthesized; a pluggable Performer layer runs the model; a Producer layer masters
+to spec. 558 tests, CUDA and ROCm images, and measured throughput: **8.3× realtime
+on an M1 GPU, 3.5× on CPU alone**, so a finished audio hour costs 7.3 minutes of
+compute and nothing in per-character billing.
+
 ### Stack
 
 Java 17-25 · Spring Boot · Python · TypeScript · LangGraph · MCP · Qdrant ·
