@@ -35,5 +35,5 @@ Java 17-25 · Spring Boot · Python · TypeScript · LangGraph · MCP · Qdrant 
 Kafka · PostgreSQL · Kubernetes · Helm · ArgoCD · GitLab CI · Prometheus/Grafana ·
 GraalVM native-image
 
-Munich. [valorhub.eu](https://valorhub.eu) ·
+[valorhub.eu](https://valorhub.eu) ·
 [LinkedIn](https://www.linkedin.com/in/maksymdonets)
