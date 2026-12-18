@@ -12,6 +12,6 @@ Backend since 2012, most of it in regulated healthcare IT. As an employee I move
 
 ### Stack
 
-GitLab CI · Docker · Helm · Argo CD · Kubernetes · SonarQube · dependency, container and licence scanning · Java · Spring Boot · Python · LLMs
+GitLab CI · GitHub Action · Docker · Helm · Argo CD · Kubernetes · SonarQube · dependency, container and licence scanning · Java · Spring Boot · Postgres · Apache AEG · Python · LLMs · pgvector & Qdrant · n8n · Cloudflare · Hetzner · DeflectDojo · ArgoCD · OWASP
 
 Free 15-minute call: [valorhub.eu](https://valorhub.eu) · [LinkedIn](https://www.linkedin.com/in/maksymdonets)
